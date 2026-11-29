@@ -125,6 +125,21 @@ window.SITE_CONTENT = {
     "items": [
       {
         "title": "新しい動画",
+        "url": "https://youtu.be/IxQJEXUoNN0",
+        "text": "ジュニオール3試合目"
+      },
+      {
+        "title": "新しい動画",
+        "url": "https://youtu.be/ofB4IsLGdLE",
+        "text": "ジュニオール2試合目"
+      },
+      {
+        "title": "新しい動画",
+        "url": "https://youtu.be/7vQ-IfpGlnY",
+        "text": "ジュニオール1試合目"
+      },
+      {
+        "title": "新しい動画",
         "url": "https://youtu.be/mtPeEmrcyGk",
         "text": "フレーテ１日２試合高木瀬"
       },
