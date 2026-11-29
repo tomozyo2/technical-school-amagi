@@ -13,13 +13,20 @@
 window.MANGA_CONTENT = {
   "series": {
     "latest": {
-      "date": "2026年11月23日",
-      "title": "練習試合キックオフ",
-      "image": "manga/episode27-1793974530032-0.png",
-      "imageUpdatedAt": "1793974530032",
-      "number": 27
+      "date": "2026年11月30日",
+      "title": "メロのシュート炸裂",
+      "image": "manga/episode28-1793974533833-0.png",
+      "imageUpdatedAt": "1793974533833",
+      "number": 28
     },
     "archive": [
+      {
+        "date": "2026年11月23日",
+        "title": "練習試合キックオフ",
+        "image": "manga/episode27-1793974530032-0.png",
+        "imageUpdatedAt": "1793974530032",
+        "number": 27
+      },
       {
         "date": "2026年11月16日",
         "title": "オーラの正体",
@@ -204,12 +211,6 @@ window.MANGA_CONTENT = {
       }
     ],
     "queue": [
-      {
-        "date": "2026年9月25日",
-        "title": "メロのシュート炸裂",
-        "image": "manga/episode28-1793974533833-0.png",
-        "imageUpdatedAt": "1793974533833"
-      },
       {
         "date": "2026年9月25日",
         "title": "ゴールはまかせろ！",
