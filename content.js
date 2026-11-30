@@ -74,7 +74,7 @@ window.SITE_CONTENT = {
     "offDates": [
       "9/22",
       "11/3",
-      "12/1"
+      "1/5"
     ]
   },
   "training": {
