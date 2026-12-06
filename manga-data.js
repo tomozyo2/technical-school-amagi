@@ -13,13 +13,20 @@
 window.MANGA_CONTENT = {
   "series": {
     "latest": {
-      "date": "2026年11月30日",
-      "title": "メロのシュート炸裂",
-      "image": "manga/episode28-1793974533833-0.png",
-      "imageUpdatedAt": "1793974533833",
-      "number": 28
+      "date": "2026年12月6日",
+      "title": "ゴールはまかせろ！",
+      "image": "manga/episode29-1793974536583-0.png",
+      "imageUpdatedAt": "1793974536583",
+      "number": 29
     },
     "archive": [
+      {
+        "date": "2026年11月30日",
+        "title": "メロのシュート炸裂",
+        "image": "manga/episode28-1793974533833-0.png",
+        "imageUpdatedAt": "1793974533833",
+        "number": 28
+      },
       {
         "date": "2026年11月23日",
         "title": "練習試合キックオフ",
@@ -211,12 +218,6 @@ window.MANGA_CONTENT = {
       }
     ],
     "queue": [
-      {
-        "date": "2026年9月25日",
-        "title": "ゴールはまかせろ！",
-        "image": "manga/episode29-1793974536583-0.png",
-        "imageUpdatedAt": "1793974536583"
-      },
       {
         "date": "2026年9月25日",
         "title": "ネコだましの逆襲",
