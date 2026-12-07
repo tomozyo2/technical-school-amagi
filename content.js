@@ -166,7 +166,7 @@ window.SITE_CONTENT = {
     "lineUrl": "https://line.me/ti/p/~hirowataritomoaki",
     "lineNote": "QRコードを読み取るか、下のボタンから友だち追加",
     "mailto": "amagifc@gmail.com",
-    "formUrl": "https://script.google.com/macros/s/AKfycbw14mhGYtE0_aRMoqbsvnFbu-EW5ag6U1sCQply0zVuuTXEnI9SMWsKVpp2ItfEYIUe/exec",
+    "formUrl": "",
     "mailNote": "お問い合わせ・体験申込みはこちらから",
     "instagramUrl": "https://www.instagram.com/reel/DgaGyVfpwbP/",
     "instagramLabel": "📷 12/1Instagramを見る"
