@@ -122,6 +122,12 @@ window.SITE_CONTENT = {
     "heading": "お知らせ",
     "items": [
       {
+        "date": "2026.12.07",
+        "important": false,
+        "title": "来週日曜日は公式戦です",
+        "body": "出場する選手も、できなかった選手もみんなで戦おう"
+      },
+      {
         "date": "2026.10.29",
         "important": false,
         "title": "リフティング１００回、達成者　ゆたか　おめでとう",
