@@ -101,13 +101,6 @@ window.SITE_CONTENT = {
       {
         "kind": "theme",
         "icon": "⚽",
-        "title": "11月のテーマ",
-        "bold": "",
-        "text": "チームでの奪い方の強化\nカバーリングとポジショニング"
-      },
-      {
-        "kind": "theme",
-        "icon": "⚽",
         "title": "12月のテーマ",
         "bold": "",
         "text": "近づかない\nパス出さない\n前を向かない"
