@@ -116,7 +116,13 @@ window.SITE_CONTENT = {
   },
   "videos": {
     "heading": "動画",
-    "items": []
+    "items": [
+      {
+        "title": "朝倉５",
+        "url": "https://youtu.be/EGnv-pBCw44",
+        "text": ""
+      }
+    ]
   },
   "news": {
     "heading": "お知らせ",
