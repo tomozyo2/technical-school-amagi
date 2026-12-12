@@ -118,6 +118,16 @@ window.SITE_CONTENT = {
     "heading": "動画",
     "items": [
       {
+        "title": "朝倉３",
+        "url": "https://youtu.be/iMljkjGOLOE",
+        "text": ""
+      },
+      {
+        "title": "朝倉４",
+        "url": "https://youtu.be/Fu4HB6ZZdx4",
+        "text": ""
+      },
+      {
         "title": "朝倉５",
         "url": "https://youtu.be/EGnv-pBCw44",
         "text": ""
