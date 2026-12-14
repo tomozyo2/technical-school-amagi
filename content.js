@@ -118,6 +118,16 @@ window.SITE_CONTENT = {
     "heading": "動画",
     "items": [
       {
+        "title": "フジパン１試合水田",
+        "url": "https://youtu.be/fncVqzL4bbY",
+        "text": ""
+      },
+      {
+        "title": "フジパン２試合荒木",
+        "url": "https://youtu.be/l_HOfkbG91A",
+        "text": ""
+      },
+      {
         "title": "朝倉１",
         "url": "https://youtu.be/06sgaPG4RPM",
         "text": ""
