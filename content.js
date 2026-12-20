@@ -126,31 +126,6 @@ window.SITE_CONTENT = {
         "title": "フジパン２試合荒木",
         "url": "https://youtu.be/l_HOfkbG91A",
         "text": ""
-      },
-      {
-        "title": "朝倉１",
-        "url": "https://youtu.be/06sgaPG4RPM",
-        "text": ""
-      },
-      {
-        "title": "朝倉２",
-        "url": "https://youtu.be/lqGWN-CSRDQ",
-        "text": ""
-      },
-      {
-        "title": "朝倉３",
-        "url": "https://youtu.be/iMljkjGOLOE",
-        "text": ""
-      },
-      {
-        "title": "朝倉４",
-        "url": "https://youtu.be/Fu4HB6ZZdx4",
-        "text": ""
-      },
-      {
-        "title": "朝倉５",
-        "url": "https://youtu.be/EGnv-pBCw44",
-        "text": ""
       }
     ]
   },
