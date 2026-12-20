@@ -13,13 +13,20 @@
 window.MANGA_CONTENT = {
   "series": {
     "latest": {
-      "date": "2026年12月13日",
-      "title": "ネコだましの逆襲",
-      "image": "manga/episode30-1793974540299-0.png",
-      "imageUpdatedAt": "1793974540299",
-      "number": 30
+      "date": "2026年12月20日",
+      "title": "残り5分まで待て！",
+      "image": "manga/episodex-1790350000000-0.png",
+      "imageUpdatedAt": "1790350000000",
+      "number": 31
     },
     "archive": [
+      {
+        "date": "2026年12月13日",
+        "title": "ネコだましの逆襲",
+        "image": "manga/episode30-1793974540299-0.png",
+        "imageUpdatedAt": "1793974540299",
+        "number": 30
+      },
       {
         "date": "2026年12月6日",
         "title": "ゴールはまかせろ！",
@@ -225,12 +232,6 @@ window.MANGA_CONTENT = {
       }
     ],
     "queue": [
-      {
-        "date": "2026年9月25日",
-        "title": "残り5分まで待て！",
-        "image": "manga/episodex-1790350000000-0.png",
-        "imageUpdatedAt": "1790350000000"
-      },
       {
         "date": "2026年10月5日",
         "title": "レオのプライド",
