@@ -26,6 +26,7 @@
   var TOKEN_KEY = "amagi-passphrase"; // 端末に保存する「合言葉」
   var AUTH_KEY = "amagi-admin-auth-until";
   var AUTH_DURATION_MS = 30 * 24 * 60 * 60 * 1000; // 合言葉の入力を省略できる期間（30日）
+  var DIARY_DRAFT_KEY = "amagi-diary-draft"; // 書きかけの「独り言」をこの端末に取っておく場所
 
   // 以前の方式で端末に保存していた鍵（GitHub・GoatCounter）。もう使わないので消す
   try {
@@ -67,6 +68,75 @@
   var currentMangaSha = null;
   var scrollTargetId = null;
   var diaryLoadedLatest = null; // 読み込み直後の「独り言」最新回（回数が変わったか比べるための控え）
+
+  /* ===== 独り言の下書き（書いた文章が消えないよう、この端末に自動で取っておく） ===== */
+  function saveDiaryDraft() {
+    if (!data || !data.diary || !data.diary.latest) return;
+    try {
+      var now = JSON.stringify(data.diary.latest);
+      if (diaryLoadedLatest && now === JSON.stringify(diaryLoadedLatest)) return; // 変更なし
+      localStorage.setItem(DIARY_DRAFT_KEY, JSON.stringify({ savedAt: Date.now(), latest: data.diary.latest }));
+    } catch (e) { console.warn("下書きの保存に失敗:", e); }
+  }
+  function clearDiaryDraft() {
+    try { localStorage.removeItem(DIARY_DRAFT_KEY); } catch (e) {}
+  }
+  // 読み込み直後に、保存されていない下書きがあれば復元するか聞く
+  function offerDiaryDraftRestore() {
+    if (!data || !data.diary) return;
+    var raw = null;
+    try { raw = localStorage.getItem(DIARY_DRAFT_KEY); } catch (e) {}
+    if (!raw) return;
+    var draft;
+    try { draft = JSON.parse(raw); } catch (e) { clearDiaryDraft(); return; }
+    if (!draft || !draft.latest) { clearDiaryDraft(); return; }
+    if (JSON.stringify(draft.latest) === JSON.stringify(data.diary.latest)) { clearDiaryDraft(); return; }
+    var when = draft.savedAt ? new Date(draft.savedAt).toLocaleString("ja-JP") : "";
+    var ok = window.confirm(
+      "保存されていない「独り言」の下書きが見つかりました。\n\n" +
+      "タイトル：" + (draft.latest.title || "（なし）") + "\n" +
+      "書いた日時：" + when + "\n\n" +
+      "この下書きを復元しますか？\n（復元したら、最後に「保存する」を押してください）"
+    );
+    if (ok) {
+      data.diary.latest = draft.latest;
+    } else if (window.confirm("この下書きを消してもいいですか？\n（「キャンセル」なら消さずに残しておきます）")) {
+      clearDiaryDraft();
+    }
+  }
+  // 入力のたびに下書きを取っておく（管理者モードのときだけ）
+  document.addEventListener("input", function () {
+    if (document.body.classList.contains("admin-mode-on")) saveDiaryDraft();
+  }, true);
+  window.addEventListener("pagehide", function () {
+    if (document.body.classList.contains("admin-mode-on")) saveDiaryDraft();
+  });
+  setInterval(function () {
+    if (document.body.classList.contains("admin-mode-on")) saveDiaryDraft();
+  }, 5000);
+
+  // 保存に失敗したときは、見逃さないよう大きく知らせる
+  function showSaveError(msg) {
+    if (barMsg) {
+      barMsg.textContent = "⚠ " + msg;
+      barMsg.style.color = "#fff";
+      barMsg.style.background = "#d32f2f";
+      barMsg.style.padding = "4px 8px";
+      barMsg.style.borderRadius = "4px";
+      barMsg.style.fontWeight = "bold";
+    }
+    window.alert(
+      "⚠ 保存に失敗しました！\n\n" + msg + "\n\n" +
+      "書いた独り言は、この端末に下書きとして残っています。\n" +
+      "少し待ってから、もう一度「保存する」を押してください。\n" +
+      "（何度やってもダメなら、文章をコピーしてメモ帳などに取っておいてください）"
+    );
+  }
+  function resetBarMsgStyle() {
+    if (!barMsg) return;
+    barMsg.style.color = ""; barMsg.style.background = ""; barMsg.style.padding = "";
+    barMsg.style.borderRadius = ""; barMsg.style.fontWeight = "";
+  }
 
   // タイトルから「〜回」の回数（数字）を取り出す。全角数字にも対応。見つからなければnull
   // （「U12」のような回数以外の数字を拾わないよう、「回」の直前の数字だけを見る）
@@ -297,6 +367,7 @@
       }
       submitBtn.disabled = false;
       closeLoginModal();
+      offerDiaryDraftRestore();
       enterAdminMode();
     } catch (err) {
       modalNote.textContent = "";
@@ -809,6 +880,8 @@
       barMsg.textContent = "合言葉が見つかりません。一度「終了する」してから、もう一度お入りください。";
       return;
     }
+    saveDiaryDraft();
+    resetBarMsgStyle();
     barMsg.textContent = "保存中...";
     try {
       var pendingDeletes = window.__adminPendingDeletes || [];
@@ -910,6 +983,7 @@
         }
         var diaryResJson = await diaryRes.json();
         currentDiarySha = diaryResJson.content.sha;
+        clearDiaryDraft(); // 保存できたので下書きは不要
       }
 
       if (data.manga) {
@@ -940,7 +1014,7 @@
 
       barMsg.textContent = "✅ GitHubに保存しました（" + new Date().toLocaleTimeString("ja-JP") + "）。1分ほどでサイトに反映されます。";
     } catch (err) {
-      barMsg.textContent = (err && err.message) ? err.message : String(err);
+      showSaveError((err && err.message) ? err.message : String(err));
     }
   }
 
