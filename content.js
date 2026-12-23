@@ -179,8 +179,8 @@ window.SITE_CONTENT = {
     "mailto": "amagifc@gmail.com",
     "formUrl": "",
     "mailNote": "お問い合わせ・体験申込みはこちらから",
-    "instagramUrl": "https://www.instagram.com/reel/DhA1wlmB265/",
-    "instagramLabel": "📷 12/16Instagramを見る"
+    "instagramUrl": "https://www.instagram.com/reel/DhQMrGPhc1C/",
+    "instagramLabel": "📷 12/22Instagramを見る"
   },
   "footer": {
     "note": "毎週火曜日 17:45〜19:30／丸山公園多目的広場",
