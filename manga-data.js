@@ -13,13 +13,20 @@
 window.MANGA_CONTENT = {
   "series": {
     "latest": {
-      "date": "2026年12月20日",
-      "title": "残り5分まで待て！",
-      "image": "manga/episodex-1790350000000-0.png",
-      "imageUpdatedAt": "1790350000000",
-      "number": 31
+      "date": "2026年12月30日",
+      "title": "レオのプライド",
+      "image": "manga/episode32-1791169881000-0.png",
+      "imageUpdatedAt": "1791169881000",
+      "number": 32
     },
     "archive": [
+      {
+        "date": "2026年12月20日",
+        "title": "残り5分まで待て！",
+        "image": "manga/episodex-1790350000000-0.png",
+        "imageUpdatedAt": "1790350000000",
+        "number": 31
+      },
       {
         "date": "2026年12月13日",
         "title": "ネコだましの逆襲",
@@ -232,12 +239,6 @@ window.MANGA_CONTENT = {
       }
     ],
     "queue": [
-      {
-        "date": "2026年10月5日",
-        "title": "レオのプライド",
-        "image": "manga/episode32-1791169881000-0.png",
-        "imageUpdatedAt": "1791169881000"
-      },
       {
         "date": "2026年10月5日",
         "title": "ニャーランドの実力",
