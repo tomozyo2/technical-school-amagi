@@ -87,13 +87,13 @@ window.SITE_CONTENT = {
         "date": "",
         "title": "練習メニュー",
         "bold": "",
-        "text": "リフティング\nアジリティ\nトラップバージョン1と2\n1対1\nミニゲーム"
+        "text": "おやすみです。"
       },
       {
         "icon": "⚽\n",
         "title": "練習メニュー",
         "bold": "",
-        "text": "マーカートレーニング\nアウトサイトパス\n1対2カバー\n2体２＋キーパー\nミニゲーム\n",
+        "text": "おやすみです。",
         "kind": "menu",
         "group": "high",
         "date": "\n"
@@ -133,7 +133,7 @@ window.SITE_CONTENT = {
     "heading": "お知らせ",
     "items": [
       {
-        "date": "2026.12.14",
+        "date": "2026.12.30",
         "important": false,
         "title": "公式戦お疲れ様でした",
         "body": "応援サポートありがとうございます"
